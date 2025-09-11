@@ -1,0 +1,29 @@
+{
+  "name": "LinkedIn Learning: Spec-Driven Development with Spec Kit",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {},
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        // Always open README.md on load. - DO NOT REMOVE
+        "README.md"
+      ]
+    },
+    "vscode": {
+      // Set *default* container-specific settings.json values on container create. - DO NOT REMOVE
+      "settings": {
+        "terminal.integrated.shell.linux": "/bin/bash"
+      },
+      // Add the IDs of extensions you want installed when the container is created.
+      "extensions": [
+        // LinkedIn Learning Theme - DO NOT REMOVE
+        "linkedinlearning.linkedinlearning-vscode-theme"
+        // Additional Extensions Here
+      ]
+    }
+  },
+  // Pull all branches - DO NOT REMOVE
+  "postAttachCommand": "git pull --all"
+}
+
+// DevContainer Reference: https://containers.dev/implementors/json_reference/
