@@ -1,6 +1,10 @@
 {
   "name": "LinkedIn Learning: Spec-Driven Development with Spec Kit",
-  "features": {},
+  "features": {
+    "ghcr.io/astral-sh/uv/uv:latest": {
+      "version": "latest" // Or a specific version like "0.1.0"
+    }
+  },
   "customizations": {
     "codespaces": {
       "openFiles": [
