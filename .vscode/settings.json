@@ -16,7 +16,7 @@
   "files.autoSave": "afterDelay",
   "notebook.output.wordWrap": true,
   "terminal.integrated.fontSize": 18,
-  "workbench.colorTheme": "Visual Studio Dark",
+  "workbench.colorTheme": "LinkedIn Learning Dark",
   "workbench.fontAliasing": "antialiased",
   "workbench.statusBar.visible": true
 }
