@@ -1,6 +1,5 @@
 {
   "name": "LinkedIn Learning: Spec-Driven Development with Spec Kit",
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
   "features": {},
   "customizations": {
     "codespaces": {
