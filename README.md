@@ -1,7 +1,16 @@
-# COURSENAME
-This is the repository for the LinkedIn Learning course `course-name`. The full course is available from [LinkedIn Learning][lil-course-url].
+# Spec-Driven Development with GitHub Spec Kit
+
+This is the repository for the LinkedIn Learning course `Spec-Driven Development with GitHub Spec Kit`. The full course is available from [LinkedIn Learning][lil-course-url].
 
 ![lil-thumbnail-url]
+
+## Course Description
+
+AI coding agents are only as good as the instructions and context they are given. This can be a challenge when you start on a greenfield project, have to work within tight specifications, or are refactoring or updating old code to new specs.
+
+In spec-driven development you start by defining the specifications for your project, then formulate a plan, identify tasks to be performed, and finally implement the whole thing.
+
+Spec Kit is an open source toolkit from GitHub, which streamlines AI-powered spec-driven development. It works with GitHub Copilot, Claude Code, Gemini CLI, and other AI coding tools. Spec Kit gives you tools to define and refine your project's spec, generate plans and tasks, implement everything in code, and review the results to ensure your project stays on spec.
 
 ## How to use these exercise files
 
@@ -101,9 +110,9 @@ Once the first set of tasks is complete, start working on your project to test a
 
 ## Instructor
 
-Instructor name
+Morten Rand-Hendriksen
 
-Instructor description
+Principal Staff Instructor, Speaker, Web Designer, and Software Developer
 
                             
 
@@ -112,6 +121,6 @@ Check out my other courses on [LinkedIn Learning](https://www.linkedin.com/learn
 
 [0]: # (Replace these placeholder URLs with actual course URLs)
 
-[lil-course-url]: https://www.linkedin.com/learning/
-[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D4E0DAQG0eDHsyOSqTA/learning-public-crop_675_1200/B4EZVdqqdwHUAY-/0/1741033220778?e=2147483647&v=beta&t=FxUDo6FA8W8CiFROwqfZKL_mzQhYx9loYLfjN-LNjgA
+[lil-course-url]: https://www.linkedin.com/learning/spec-driven-development-with-github-spec-kit
+[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D4D0DAQFauzkAfmrLTw/learning-public-crop_675_1200/B4DZk6D_uTIEAg-/0/1757615750355?e=2147483647&v=beta&t=QXxuylYCt-RUd8AYTx7LLWOjMDkP4zmou0WN0Kw1PRE
 
